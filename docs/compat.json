@@ -1,24 +1,24 @@
 {
  "version": "v1.40.2-shizuku",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "where": "Android 14 emulator (API 34), arm64-v8a APK",
  "packages": [
   {
    "name": "python3",
    "ok": true,
-   "seconds": 47,
+   "seconds": 43,
    "why": ""
   },
   {
    "name": "python3-venv-pip",
    "ok": true,
-   "seconds": 127,
+   "seconds": 120,
    "why": ""
   },
   {
    "name": "nodejs-npm",
    "ok": true,
-   "seconds": 277,
+   "seconds": 276,
    "why": ""
   },
   {
@@ -42,61 +42,61 @@
   {
    "name": "rust",
    "ok": false,
-   "seconds": 32,
-   "why": "the test failed: $ printf \"fn main() { println!(\\\"hello from Rust\\\"); }\\n\" > h.rs && rustc h.rs -o hrs && ./hrs bash: line 1: 13119 Illegal instruction rustc h.rs -o hrs exit status 132"
+   "seconds": 31,
+   "why": "the test failed: $ printf \"fn main() { println!(\\\"hello from Rust\\\"); }\\n\" > h.rs && rustc h.rs -o hrs && ./hrs bash: line 1: 12969 Illegal instruction rustc h.rs -o hrs exit status 132"
   },
   {
    "name": "go",
    "ok": false,
-   "seconds": 22,
-   "why": "the test failed: $ printf \"package main\\nimport \\\"fmt\\\"\\nfunc main() { fmt.Println(\\\"hello from Go\\\") }\\n\" > h.go && go run h.go Error running /data/app/~~kT1Ayv06tJzbETLbAcuvQQ==/org.cortex.terminal-HdNZqVBU-o2oREIJNGhyHg==/lib/arm64/libcortex-exec.so: Unable to get realpath of go exit status 255"
+   "seconds": 21,
+   "why": "the test failed: $ printf \"package main\\nimport \\\"fmt\\\"\\nfunc main() { fmt.Println(\\\"hello from Go\\\") }\\n\" > h.go && go run h.go Error running /data/app/~~j0iK9gm4DFNosRY2DasXCQ==/org.cortex.terminal-CxQoR2oVa3ShKSSFACqLtQ==/lib/arm64/libcortex-exec.so: Unable to get realpath of go exit status 255"
   },
   {
    "name": "java",
    "ok": false,
-   "seconds": 36,
-   "why": "the test failed: # bash: line 1: 13462 Aborted javac H.java exit status 134"
+   "seconds": 35,
+   "why": "the test failed: # bash: line 1: 13299 Aborted javac H.java exit status 134"
   },
   {
    "name": "php",
    "ok": true,
-   "seconds": 263,
+   "seconds": 257,
    "why": ""
   },
   {
    "name": "ruby",
    "ok": true,
-   "seconds": 19,
+   "seconds": 20,
    "why": ""
   },
   {
    "name": "perl",
    "ok": true,
-   "seconds": 4,
+   "seconds": 3,
    "why": ""
   },
   {
    "name": "lua",
    "ok": true,
-   "seconds": 9,
+   "seconds": 8,
    "why": ""
   },
   {
    "name": "git",
    "ok": true,
-   "seconds": 11,
+   "seconds": 12,
    "why": ""
   },
   {
    "name": "curl-https",
    "ok": true,
-   "seconds": 10,
+   "seconds": 8,
    "why": ""
   },
   {
    "name": "wget",
    "ok": true,
-   "seconds": 8,
+   "seconds": 9,
    "why": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "sqlite3",
    "ok": true,
-   "seconds": 8,
+   "seconds": 9,
    "why": ""
   },
   {
@@ -120,13 +120,13 @@
   {
    "name": "xz-zstd",
    "ok": true,
-   "seconds": 10,
+   "seconds": 11,
    "why": ""
   },
   {
    "name": "rsync",
    "ok": true,
-   "seconds": 12,
+   "seconds": 14,
    "why": ""
   },
   {
@@ -150,7 +150,7 @@
   {
    "name": "vim",
    "ok": true,
-   "seconds": 17,
+   "seconds": 16,
    "why": ""
   },
   {
@@ -168,43 +168,43 @@
   {
    "name": "zsh",
    "ok": true,
-   "seconds": 20,
+   "seconds": 18,
    "why": ""
   },
   {
    "name": "fish",
    "ok": true,
-   "seconds": 22,
+   "seconds": 23,
    "why": ""
   },
   {
    "name": "redis",
    "ok": true,
-   "seconds": 20,
+   "seconds": 19,
    "why": ""
   },
   {
    "name": "nginx",
    "ok": true,
-   "seconds": 20,
+   "seconds": 19,
    "why": ""
   },
   {
    "name": "mariadb",
    "ok": true,
-   "seconds": 89,
+   "seconds": 83,
    "why": ""
   },
   {
    "name": "postgresql-client",
    "ok": true,
-   "seconds": 39,
+   "seconds": 38,
    "why": ""
   },
   {
    "name": "postgresql",
    "ok": true,
-   "seconds": 108,
+   "seconds": 110,
    "why": ""
   }
  ]
