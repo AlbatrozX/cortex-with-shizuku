@@ -1,22 +1,20 @@
 name: "Corriger Cortex et publier l’APK / Patch Cortex and publish the APK"
 
 # Français
-# Automatique : chaque jour, si une nouvelle version officielle de Cortex
+# Hebdomadaire : chaque samedi à midi (Europe/Paris, lancé par Muse), si une nouvelle version officielle de Cortex
 # (ssfuisu/cortex) existe et n’a pas encore sa Release ici, on télécharge
 # l’APK officiel, on le corrige (Shizuku + CortexService exporté, voir
 # scripts/patch-cortex.py), on le signe et on publie la Release avec l’APK.
 # Déclenchable aussi à la main (onglet Actions > Run workflow).
 #
 # English
-# Automatic: every day, if a new official Cortex release
+# Weekly: every Saturday at noon (Europe/Paris, launched by Muse), if a new official Cortex release
 # (ssfuisu/cortex) exists and does not yet have a Release here, download
 # the official APK, patch it (Shizuku + exported CortexService, see
 # scripts/patch-cortex.py), sign it and publish the Release with the APK.
 # Can also be run manually (Actions tab > Run workflow).
 
 on:
-  schedule:
-    - cron: "17 5 * * *" # tous les jours vers 05:17 UTC / every day around 05:17 UTC
   workflow_dispatch:
 
 permissions:

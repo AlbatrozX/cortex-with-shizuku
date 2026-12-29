@@ -1,12 +1,10 @@
 name: Package Compatibility
 
-# Which popular packages work in Cortex (tests/e2e/compat.sh): every night with the latest release, on
+# Which popular packages work in Cortex (tests/e2e/compat.sh): every Saturday at noon (Europe/Paris, launched by Muse) with the latest release, on
 # the API 34 emulator, and on request with another release. The table is in the job summary and the
 # logs of each package are in the artifact. A package that does not work is a finding: the run only
 # fails when the test itself does.
 on:
-  schedule:
-    - cron: "17 3 * * *"
   workflow_dispatch:
     inputs:
       release:
@@ -21,12 +19,16 @@ on:
         description: "Test the APKs of this run of Build and Release (a dry run's artifact) instead of a release"
         type: string
         default: ""
+      weekly_publish:
+        description: "Saturday weekly run: publish the results on the website (latest release, all packages)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
   actions: read
 
-# The nightly run of the latest release also updates docs/compat.json, which the website's
+# The Saturday weekly run of the latest release also updates docs/compat.json, which the website's
 # compatibility page shows (see "Publish the results on the website").
 
 concurrency:
@@ -100,12 +102,12 @@ jobs:
           path: e2e-out
           retention-days: 30
 
-      # Only the scheduled run of the latest release: a run with a chosen release, some packages
+      # Only the Saturday weekly run of the latest release: a run with a chosen release, some packages
       # or a dry run's APKs is not what the page describes. The commit only touches docs/ and
       # skips CI.
       - name: Publish the results on the website
         # A run that timed out leaves part of the list: only a finished one replaces the page's
-        if: always() && steps.emulator.outcome == 'success' && github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+        if: always() && steps.emulator.outcome == 'success' && inputs.weekly_publish == true && inputs.release == '' && inputs.only == '' && inputs.apk_run == '' && github.ref == 'refs/heads/main'
         run: |
           set -euo pipefail
           RESULTS=e2e-out/cortex-e2e/results.txt

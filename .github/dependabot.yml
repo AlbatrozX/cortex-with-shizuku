@@ -5,7 +5,10 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: monthly
+      interval: weekly
+      day: saturday
+      time: "12:00"
+      timezone: Europe/Paris
     groups:
       actions:
         patterns: ["*"]
