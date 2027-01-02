@@ -2,9 +2,9 @@
 
 ## 1.40.1-shizuku (2026-12-26)
 
-- Le bot GitHub Actions reprend la version officielle 1.40.1, applique le mini-correctif Shizuku, signe avec la clé stable de Lucas et publie la release de ce fork.
+- Le bot GitHub Actions reprend la version officielle 1.40.1, applique le mini-correctif Shizuku, signe avec la clé stable d'AlbatrozX et publie la release de ce fork.
 - La reconstruction ne passe plus par les ressources Apktool qui échouaient sur les styles enum : seul le manifeste est compilé avec aapt2, puis réinjecté dans l’APK officiel.
-- Le bouton de mise à jour intégré récupère désormais `update.json` sur la vitrine de ce fork, donc toujours la version Shizuku signée par Lucas, jamais l’APK officiel.
+- Le bouton de mise à jour intégré récupère désormais `update.json` sur la vitrine de ce fork, donc toujours la version Shizuku signée par AlbatrozX, jamais l’APK officiel.
 
 ---
 
@@ -12,15 +12,15 @@
 
 ## 1.40.1-shizuku (2026-12-26)
 
-- The GitHub Actions bot takes the official 1.40.1 release, applies the minimal Shizuku patch, signs with Lucas’s stable key and publishes this fork’s release.
+- The GitHub Actions bot takes the official 1.40.1 release, applies the minimal Shizuku patch, signs with AlbatrozX’s stable key and publishes this fork’s release.
 - Rebuilding no longer goes through the Apktool resources that failed on enum styles: only the manifest is compiled with aapt2, then reinjected into the official APK.
-- The built-in update button now downloads `update.json` from this fork’s project page, so it always gets Lucas’s signed Shizuku build, never the official APK.
+- The built-in update button now downloads `update.json` from this fork’s project page, so it always gets AlbatrozX’s signed Shizuku build, never the official APK.
 
 ---
 
 # Français
 
-## Fork Shizuku de Lucas Soboul (AlbatrozX)
+## Fork Shizuku d'AlbatrozX
 
 Préparé avec l'aide d'une IA et testé par moi-même.
 
@@ -30,7 +30,7 @@ Les versions corrigées pour Shizuku sont publiées dans les releases de ce dép
 
 # English
 
-## Lucas Soboul’s Shizuku fork (AlbatrozX)
+## AlbatrozX’s Shizuku fork (AlbatrozX)
 
 Prepared with the help of an AI and tested by myself.
 
