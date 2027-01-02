@@ -132,4 +132,4 @@ jobs:
         with:
           name: emulator-test-results-${{ matrix.id }}
           path: e2e-out
-          retention-days: 14
+          retention-days: 1
