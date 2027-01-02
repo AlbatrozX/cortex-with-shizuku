@@ -100,7 +100,7 @@ jobs:
         with:
           name: package-compatibility
           path: e2e-out
-          retention-days: 30
+          retention-days: 1
 
       # Only the Saturday weekly run of the latest release: a run with a chosen release, some packages
       # or a dry run's APKs is not what the page describes. The commit only touches docs/ and
