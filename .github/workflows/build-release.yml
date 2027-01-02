@@ -419,7 +419,7 @@ jobs:
           name: cortex-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
-          retention-days: 3
+          retention-days: 1
 
       - name: Build Release APKs
         if: github.event_name != 'pull_request'
@@ -583,7 +583,7 @@ jobs:
         with:
           name: cortex-release-apks
           path: release-apks/*.apk
-          retention-days: ${{ github.event.inputs.dry_run == 'true' && 1 || 90 }}
+          retention-days: 1
 
       # The debug app and UbuntuOnDeviceTest for Firebase Test Lab (device-test.yml), when the
       # repository is set up for it (tests/device/README.md)
@@ -600,7 +600,7 @@ jobs:
             app/build/outputs/apk/debug/*arm64-v8a*.apk
             app/build/outputs/apk/androidTest/debug/*.apk
           if-no-files-found: error
-          retention-days: 3
+          retention-days: 1
 
       # Anyone can check that a release's APK was built here from this repository's source, by this
       # workflow, at this commit: gh attestation verify FILE --repo ssfuisu/cortex (signing/README.md)
